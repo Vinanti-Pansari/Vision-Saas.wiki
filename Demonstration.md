@@ -1,4 +1,4 @@
-# demonstration
+# Demonstration
 
 Live app: https://vision-saas.wl.r.appspot.com
 
