@@ -1,4 +1,4 @@
-# state of system
+# State of system
 
 **Status: fully working.**
 
