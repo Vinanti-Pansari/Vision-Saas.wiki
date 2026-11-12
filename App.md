@@ -1,4 +1,4 @@
-# app
+# App
 
 **Deployed application (live):** https://vision-saas.wl.r.appspot.com
 
